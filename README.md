@@ -9,6 +9,14 @@ A website about the perks of [Battle Brothers](https://store.steampowered.com/ap
 
 Each dataset is one mod setup at one version, exported from the running game, so the texts are exactly what the game shows.
 
+## Privacy
+
+The site collects nothing: no telemetry, no analytics, no cookies, no accounts and no requests to third parties. It loads only its own files.
+
+- Your tier lists and settings stay in your browser's local storage, on your device
+- Share links keep the list after the `#`, a part of the link that browsers never send to the server
+- The host, GitHub Pages, keeps standard server logs like any web host (see [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement))
+
 ## This repository
 
 This is the deployed website: a copy of the website source plus all published datasets in `data/`. It is served by GitHub Pages. The website files are copied here from the source repository; changes to them belong there.
