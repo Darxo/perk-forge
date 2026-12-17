@@ -1,0 +1,68 @@
+/* pages/browser.css: the Perk Browser */
+
+/* Toolbar: search, view switch, filters */
+.browser-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: .5rem;
+	margin: .75rem 0 .5rem;
+}
+
+.result-count { margin: 0 0 1rem; color: var(--text-dim); font-size: .9rem; }
+
+/* List view */
+.perk-list {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(22rem, 1fr));
+	gap: 1rem;
+	align-items: start;
+}
+
+.other-perks { margin-top: 2rem; }
+.other-perks > summary {
+	margin-bottom: 1rem;
+	color: var(--text-dim);
+	font-size: 1.1rem;
+	cursor: pointer;
+}
+
+/* Trees view: like Dynamic Perks' perk group overview, a row per perk group and a column per tier */
+.tree-table { --tree-line: 1px solid #0001; padding: 0 .75rem .75rem; }
+.tree-tier-head, .tree-row {
+	display: grid;
+	grid-template-columns: 15rem repeat(var(--tiers), minmax(0, 1fr));
+	gap: 0 .5rem;
+	align-items: center;
+}
+.tree-tier-head {	/* stays visible while scrolling the table */
+	position: sticky;
+	top: 0;
+	z-index: 1;
+	background: var(--parchment);
+	border-bottom: 1px solid var(--parchment-edge);
+	color: var(--ink-dim);
+	font-size: .85rem;
+	font-weight: bold;
+	text-align: center;
+}
+.tree-tier-head > span { padding: .4rem 0; }
+.tree-tier-head > span + span { border-left: var(--tree-line); }
+.tree-category { margin: 1rem 0 .3rem; color: var(--ink); font-size: 2.0rem; text-align: center; }
+.tree-row { min-height: 46px; border-top: var(--tree-line); }
+.tree-row:hover { background: #0000000a; }
+.tree-group-name { display: flex; align-items: center; gap: .5rem; padding: 2px 0; font-weight: bold; }
+.tree-icon { width: 32px; height: 32px; flex: none; }
+.tree-cell {	/* full row height, so the column lines meet from row to row */
+	display: flex;
+	flex-wrap: wrap;
+	align-self: stretch;
+	align-items: center;
+	align-content: center;
+	justify-content: center;
+	gap: .25rem;
+	padding: 2px 0;
+	border-left: var(--tree-line);
+}
+.tree-cell .perk-icon { width: 40px; height: 40px; }
+.perk-tile.is-dimmed { opacity: .25; }

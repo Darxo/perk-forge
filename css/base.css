@@ -1,0 +1,96 @@
+/* Perk Forge: dark wood page, parchment for everything with game text (the game's text colors are made for parchment) */
+:root {
+	--bg: #17110c;
+	--bg-light: #2a1e14;
+	--wood: #3a2a1c;
+	--line: #5a4329;
+	--text: #e6d8b8;
+	--text-dim: #a8977a;
+	--gold: #c9a24a;
+	--parchment: #ecdfbf;
+	--parchment-dark: #dccaa0;
+	--parchment-edge: #8a6d43;
+	--ink: #2a1f14;
+	--ink-dim: #5c4a35;
+	--link: #6a3b0c;
+	--font: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+	--sign-pad: .25em;	/* space around "+" before numbers; about the width of the &nbsp around Hardened's minus */
+	--warn: #e0704f;
+	--bar-fill: #7a6a4a;	/* progress bars in tooltips */
+	--field-light: #fffaf0;	/* text fields on parchment */
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+
+body {
+	min-height: 100vh;
+	background: radial-gradient(ellipse at top, var(--bg-light), var(--bg) 70%) fixed;
+	color: var(--text);
+	font: 16px/1.45 var(--font);
+}
+
+a { color: var(--gold); }
+
+main {
+	max-width: 1400px;
+	margin: 0 auto;
+	padding: 1.5rem;
+}
+.status { color: var(--text-dim); }
+.error {
+	padding: 1rem;
+	background: #4a1712;
+	border: 1px solid #8f1e1e;
+	border-radius: 4px;
+	white-space: pre-wrap;
+}
+.page-title { margin: 0 0 .25rem; color: var(--gold); font-size: 1.6rem; }
+.page-intro { margin: 0 0 1.25rem; color: var(--text-dim); }
+.section-title { margin: 0 0 .75rem; color: var(--gold); font-size: 1.25rem; }
+.notice {
+	padding: .5rem .8rem;
+	background: #0003;
+	border: 1px solid var(--line);
+	color: var(--text-dim);
+}
+
+/* Parchment surfaces */
+.parchment {
+	background: linear-gradient(var(--parchment), var(--parchment-dark));
+	color: var(--ink);
+	border: 1px solid var(--parchment-edge);
+	border-radius: 3px;
+	box-shadow: 0 2px 6px #000a;
+}
+
+[hidden] { display: none !important; }	/* also for elements whose class sets a display */
+
+/* Form controls on the dark page */
+.control {
+	padding: .25rem .5rem;
+	background: var(--bg);
+	color: var(--text);
+	border: 1px solid var(--line);
+	border-radius: 3px;
+	font: inherit;
+	font-size: .95rem;
+}
+button.control { cursor: pointer; }
+button.control:disabled { opacity: .45; cursor: default; }
+.control:hover, .control:focus-visible { border-color: var(--gold); outline: none; }
+select.control { max-width: 18rem; }
+.search-input { flex: 1 1 16rem; max-width: 26rem; }
+
+/* Switch: a row of buttons of which one is pressed (e.g. List | Trees) */
+.switch { display: flex; }
+.switch .control { border-radius: 0; }
+.switch .control:first-child { border-radius: 3px 0 0 3px; }
+.switch .control:last-child { border-radius: 0 3px 3px 0; }
+.switch .control + .control { margin-left: -1px; }
+.switch .control[aria-pressed="true"] {
+	position: relative;	/* its gold border on top of the neighbour's */
+	background: var(--wood);
+	color: var(--gold);
+	border-color: var(--gold);
+}
