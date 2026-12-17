@@ -17,8 +17,10 @@ This content is not covered by this project's license and remains the property o
 
 - **Attribution:** You must give appropriate credit, provide a link to the original project, and indicate if changes were made.
 - **NonCommercial:** You may not use this project for commercial purposes. This includes, but is not limited to:
-  - **Monetization:** You may not generate any form of revenue through the project or a website built from it, including direct sales, advertisements, or other financial compensations.
-  - **Donations:** You may not solicit or accept any form of financial contributions related to this project.
+  - **Monetization:** You may not generate any form of revenue from the project or pages that embed it: no direct sales, advertisements, or other financial compensations.
+  - **Donations:** You may not solicit or accept any form of financial contributions for the project or copies of it.
+  - **Exception for media:** Videos, streams, guides, articles and images made with or about Perk Forge may be monetized.
+
 - **ShareAlike:** If you remix or build upon this project, you must distribute your contributions under the same license. This includes maintaining the zero-money terms.
 
 For full license details, visit the [Creative Commons license page](https://creativecommons.org/licenses/by-nc-sa/4.0/).
