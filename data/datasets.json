@@ -14,6 +14,14 @@
    "label": "Vanilla 1.5.2.3",
    "generated": "2026-12-17T06:38:58+00:00",
    "formatVersion": 1
+  },
+  {
+   "id": "vanilla-1.5.0.15",
+   "family": "vanilla",
+   "version": "1.5.0.15",
+   "label": "Vanilla 1.5.0.15",
+   "generated": "2026-12-17T07:05:43+00:00",
+   "formatVersion": 1
   }
  ]
 }
