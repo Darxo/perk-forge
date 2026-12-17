@@ -1,0 +1,19 @@
+{
+ "defaultFamily": "vanilla",
+ "families": [
+  {
+   "id": "vanilla",
+   "label": "Vanilla"
+  }
+ ],
+ "datasets": [
+  {
+   "id": "vanilla-1.5.2.3",
+   "family": "vanilla",
+   "version": "1.5.2.3",
+   "label": "Vanilla 1.5.2.3",
+   "generated": "2026-12-17T00:26:07+00:00",
+   "formatVersion": 1
+  }
+ ]
+}
