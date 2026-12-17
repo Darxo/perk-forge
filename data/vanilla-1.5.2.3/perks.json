@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generated": "2026-12-17T00:26:07+00:00",
+ "generated": "2026-12-17T06:38:58+00:00",
  "gameVersion": "1.5.2.3",
  "dataset": {
   "id": "vanilla-1.5.2.3",
@@ -47,7 +47,7 @@
   {
    "id": "mod_perk_export",
    "name": "Perk Export",
-   "version": "0.2.0"
+   "version": "0.3.0"
   },
   {
    "id": "vanilla",
@@ -108,6 +108,7 @@
   "ui/perks/perk_62.png": "7a/7ad6e8c8e50f523a.png"
  },
  "perkGroups": [],
+ "perkGroupCategories": [],
  "perks": [
   {
    "id": "perk.adrenaline",
