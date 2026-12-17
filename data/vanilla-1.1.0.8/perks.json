@@ -1,0 +1,481 @@
+{
+ "formatVersion": 1,
+ "generated": "2026-12-17T07:40:27+00:00",
+ "gameVersion": "1.1.0.8",
+ "dataset": {
+  "id": "vanilla-1.1.0.8",
+  "family": "vanilla",
+  "version": "1.1.0.8",
+  "label": "Vanilla 1.1.0.8"
+ },
+ "mods": [
+  {
+   "id": "dlc_lindwurm",
+   "name": "DLC: Lindwurm",
+   "version": "1.0.0"
+  },
+  {
+   "id": "mod_modern_hooks",
+   "name": "Modern Hooks",
+   "version": "0.6.0"
+  },
+  {
+   "id": "mod_perk_export",
+   "name": "Perk Export",
+   "version": "0.3.0"
+  },
+  {
+   "id": "vanilla",
+   "name": "Vanilla",
+   "version": "1.1.0-8"
+  }
+ ],
+ "images": {
+  "ui/perks/perk_01.png": "ae/ae1475cc8664b67d.png",
+  "ui/perks/perk_03.png": "95/954b5c0372f9c437.png",
+  "ui/perks/perk_04.png": "60/60b17dd856a1b35c.png",
+  "ui/perks/perk_05.png": "e0/e099b4f06bae0ec7.png",
+  "ui/perks/perk_06.png": "20/200998a914778d8b.png",
+  "ui/perks/perk_07.png": "9e/9e0c9073e2023365.png",
+  "ui/perks/perk_08.png": "c9/c97ada7177813484.png",
+  "ui/perks/perk_09.png": "1f/1fc8616f4f02c6e3.png",
+  "ui/perks/perk_10.png": "f8/f8d1804ef4f3bda1.png",
+  "ui/perks/perk_11.png": "33/33be879cd811497e.png",
+  "ui/perks/perk_15.png": "35/35e76bd1de5e1d22.png",
+  "ui/perks/perk_16.png": "5f/5f68a518ffc6f14e.png",
+  "ui/perks/perk_17.png": "8e/8e0dd72b1cb857dd.png",
+  "ui/perks/perk_19.png": "5f/5ff87212414f6c12.png",
+  "ui/perks/perk_20.png": "de/de5412096d3a7767.png",
+  "ui/perks/perk_21.png": "d1/d148b6768486e56e.png",
+  "ui/perks/perk_23.png": "d1/d1575da03969ec24.png",
+  "ui/perks/perk_25.png": "5a/5abfca03eaac6409.png",
+  "ui/perks/perk_27.png": "6e/6ec25269b62a9c4a.png",
+  "ui/perks/perk_29.png": "cc/cc1002cab55c597b.png",
+  "ui/perks/perk_30.png": "93/9320f77d69efc907.png",
+  "ui/perks/perk_33.png": "d8/d8f19ef836cfa0b6.png",
+  "ui/perks/perk_35.png": "fd/fd89794443eb7f25.png",
+  "ui/perks/perk_36.png": "62/62d5d01bca6dcb97.png",
+  "ui/perks/perk_37.png": "b4/b4d635f43d5944e0.png",
+  "ui/perks/perk_38.png": "4e/4e2619e26b6879f1.png",
+  "ui/perks/perk_39.png": "cc/cccbbce2e4e7c2c6.png",
+  "ui/perks/perk_40.png": "4e/4e935af6480ed942.png",
+  "ui/perks/perk_41.png": "7a/7ae8c34acc7d03a4.png",
+  "ui/perks/perk_42.png": "b3/b3932b30a902c306.png",
+  "ui/perks/perk_43.png": "48/4884c52b4a1a277f.png",
+  "ui/perks/perk_44.png": "0d/0d82b33fa74e0626.png",
+  "ui/perks/perk_45.png": "56/5632bacf0e3707ba.png",
+  "ui/perks/perk_46.png": "db/db1dcdd2b512bf46.png",
+  "ui/perks/perk_47.png": "fa/faac5daf2523abb2.png",
+  "ui/perks/perk_48.png": "f6/f699403a74ac79bd.png",
+  "ui/perks/perk_49.png": "fb/fb7b6a4759725cbd.png",
+  "ui/perks/perk_50.png": "b1/b1d1355489e19012.png",
+  "ui/perks/perk_51.png": "34/34e56a008f6e0a99.png",
+  "ui/perks/perk_52.png": "9a/9a6754e65d8d5f86.png",
+  "ui/perks/perk_53.png": "d9/d90b454010a8a5e2.png",
+  "ui/perks/perk_54.png": "00/005cc5df464f51f6.png",
+  "ui/perks/perk_56.png": "6b/6bd28fb729c007c5.png",
+  "ui/perks/perk_57.png": "5c/5c0e77b4dab1a8dd.png",
+  "ui/perks/perk_58.png": "49/495108ed188253fc.png",
+  "ui/perks/perk_59.png": "2d/2dd8a5ba2855270b.png",
+  "ui/perks/perk_60.png": "88/88380ef0f05fff3c.png",
+  "ui/perks/perk_61.png": "31/31345eaa6ca07063.png",
+  "ui/perks/perk_62.png": "7a/7ad6e8c8e50f523a.png"
+ },
+ "perkGroups": [],
+ "perkGroupCategories": [],
+ "perks": [
+  {
+   "id": "perk.adrenalin",
+   "name": "Adrenaline",
+   "icon": "ui/perks/perk_37.png",
+   "description": "Unlocks the 'Adrenaline' skill which puts you first in the turn order for the next round, to have another turn before your enemies do. Feel the adrenaline rushing through your veins!",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_adrenalin"
+  },
+  {
+   "id": "perk.anticipation",
+   "name": "Anticipation",
+   "icon": "ui/perks/perk_10.png",
+   "description": "When being attacked with ranged weapons, gain [color=#135213]1 + 10% of your base Ranged Defense[/color] as additional Ranged Defense per tile that the attacker is away.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_anticipation"
+  },
+  {
+   "id": "perk.mastery.axe",
+   "name": "Axe Mastery",
+   "icon": "ui/perks/perk_44.png",
+   "description": "Master combat with axes and destroying shields. Skills build up [color=#8f1e1e]25%[/color] less Fatigue.\n\nSplit Shield damage to shields is increased by [color=#135213]50%[/color] when used with axes.\n\nRound Swing gains [color=#135213]+5%[/color] chance to hit.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_mastery_axe"
+  },
+  {
+   "id": "perk.backstabber",
+   "name": "Backstabber",
+   "icon": "ui/perks/perk_59.png",
+   "description": "Honor doesn't win you fights, stabbing the enemy where it hurts does. The bonus to hitchance in melee is doubled to [color=#135213]+10%[/color] for each ally surrounding and distracting your target.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_backstabber"
+  },
+  {
+   "id": "perk.bags_and_belts",
+   "name": "Bags and Belts",
+   "icon": "ui/perks/perk_20.png",
+   "description": "Unlock two extra bag slots and no longer gain a fatigue penalty from items placed in any bag slot.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_bags_and_belts"
+  },
+  {
+   "id": "perk.battle_forged",
+   "name": "Battle Forged",
+   "icon": "ui/perks/perk_03.png",
+   "description": "Specialize in heavy armor! Armor damage taken is reduced by a percentage equal to [color=#135213]5%[/color] of the total armor value of both body and head armor. The heavier your armor and helmet, the more you benefit.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_battle_forged"
+  },
+  {
+   "id": "perk.berserk",
+   "name": "Berserk",
+   "icon": "ui/perks/perk_35.png",
+   "description": "RAAARGH! Once per turn, upon killing an enemy, [color=#135213]4[/color] Action Points are immediately regained. Characters can not regain more than their maximum Action Points and no more than 4 for a single attack.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_berserk"
+  },
+  {
+   "id": "perk.mastery.bow",
+   "name": "Bow Mastery",
+   "icon": "ui/perks/perk_49.png",
+   "description": "Master the art of archery and pelting your opponents with arrows from afar. Skills build up [color=#8f1e1e]25%[/color] less Fatigue.\n\nView range and maximum firing range with bows is increased by [color=#135213]+1[/color].",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_mastery_bow"
+  },
+  {
+   "id": "perk.brawny",
+   "name": "Brawny",
+   "icon": "ui/perks/perk_40.png",
+   "description": "The fatigue and initiative penalty from wearing armor and helmet is reduced by [color=#8f1e1e]30%[/color].",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_brawny"
+  },
+  {
+   "id": "perk.bullseye",
+   "name": "Bullseye",
+   "icon": "ui/perks/perk_17.png",
+   "description": "Nailed it! The penalty to hitchance when shooting at a target you have no clear line of fire to is reduced from [color=#8f1e1e]75%[/color] to [color=#8f1e1e]50%[/color] for ranged weapons.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_bullseye"
+  },
+  {
+   "id": "perk.mastery.cleaver",
+   "name": "Cleaver Mastery",
+   "icon": "ui/perks/perk_52.png",
+   "description": "Master cleavers to inflict gruesome wounds. Skills build up [color=#8f1e1e]25%[/color] less Fatigue.\n\nBleeding damage inflicted by cleavers is doubled to [color=#135213]10[/color] per turn.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_mastery_cleaver"
+  },
+  {
+   "id": "perk.colossus",
+   "name": "Colossus",
+   "icon": "ui/perks/perk_06.png",
+   "description": "Bring it on! Hitpoints are increased by [color=#135213]25%[/color], which also reduces the chance to sustain debilitating injuries when being hit.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_colossus"
+  },
+  {
+   "id": "perk.crippling_strikes",
+   "name": "Crippling Strikes",
+   "icon": "ui/perks/perk_57.png",
+   "description": "Cripple your enemies! Lowers the threshold to inflict injuries by [color=#8f1e1e]33%[/color] for both melee and ranged attacks.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_crippling_strikes"
+  },
+  {
+   "id": "perk.mastery.crossbow",
+   "name": "Crossbow Mastery",
+   "icon": "ui/perks/perk_48.png",
+   "description": "Master crossbows and learn where to aim best. Skills build up [color=#8f1e1e]25%[/color] less Fatigue.\n\nAn additional [color=#135213]20%[/color] of damage inflicted with crossbows ignores armor.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_mastery_crossbow"
+  },
+  {
+   "id": "perk.mastery.dagger",
+   "name": "Dagger Mastery",
+   "icon": "ui/perks/perk_51.png",
+   "description": "Master swift and deadly daggers. Skills build up [color=#8f1e1e]25%[/color] less Fatigue.\n\nStab and Puncture have a reduced Action Point cost to allow for an additional attack each turn.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_mastery_dagger"
+  },
+  {
+   "id": "perk.dodge",
+   "name": "Dodge",
+   "icon": "ui/perks/perk_01.png",
+   "description": "Too fast for you! Gain [color=#135213]15%[/color] of the character's current Initiative as a bonus to Melee and Ranged Defense.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_dodge"
+  },
+  {
+   "id": "perk.duelist",
+   "name": "Duelist",
+   "icon": "ui/perks/perk_41.png",
+   "description": "Become one with your weapon and go for the weak spots! With the offhand free, an additional [color=#135213]+25%[/color] of any damage ignores armor. Does not work with two-handed weapons.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_duelist"
+  },
+  {
+   "id": "perk.coup_de_grace",
+   "name": "Executioner",
+   "icon": "ui/perks/perk_16.png",
+   "description": "Inflict additional [color=#135213]20%[/color] damage against targets that have sustained any injury effects, like a broken arm.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_coup_de_grace"
+  },
+  {
+   "id": "perk.fast_adaption",
+   "name": "Fast Adaptation",
+   "icon": "ui/perks/perk_33.png",
+   "description": "Adapt to your opponent's moves! Gain an additional stacking [color=#135213]+8%[/color] chance to hit with each attack that misses an opponent. Bonus is reset upon landing a hit.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_fast_adaption"
+  },
+  {
+   "id": "perk.fearsome",
+   "name": "Fearsome",
+   "icon": "ui/perks/perk_27.png",
+   "description": "Make them scatter and flee! Any attack that inflicts at least 1 point of damage to hitpoints triggers a morale check for the opponent, as opposed to only if at or above 15 points of damage.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_fearsome"
+  },
+  {
+   "id": "perk.mastery.flail",
+   "name": "Flail Mastery",
+   "icon": "ui/perks/perk_47.png",
+   "description": "Master flails and circumvent your opponent's shield. Skills build up [color=#8f1e1e]25%[/color] less Fatigue.\n\nLash ignores the defense bonus of shields.\n\nThresh gains [color=#135213]+5%[/color] chance to hit.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_mastery_flail"
+  },
+  {
+   "id": "perk.footwork",
+   "name": "Footwork",
+   "icon": "ui/perks/perk_25.png",
+   "description": "Unlocks the 'Footwork' skill which allows you to leave a Zone of Control without triggering free attacks by using skillful footwork.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_footwork"
+  },
+  {
+   "id": "perk.fortified_mind",
+   "name": "Fortified Mind",
+   "icon": "ui/perks/perk_08.png",
+   "description": "An iron will is not swayed from the true path easily. Resolve is increased by [color=#135213]25%[/color].",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_fortified_mind"
+  },
+  {
+   "id": "perk.gifted",
+   "name": "Gifted",
+   "icon": "ui/perks/perk_56.png",
+   "description": "Mercenary life comes easy when you're naturally gifted. Instantly gain a levelup to increase this character's attributes with maximum rolls, but without talents.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_gifted"
+  },
+  {
+   "id": "perk.mastery.hammer",
+   "name": "Hammer Mastery",
+   "icon": "ui/perks/perk_53.png",
+   "description": "Master hammers and fighting against heavily armored opponents. Skills build up [color=#8f1e1e]25%[/color] less Fatigue.\n\nDestroy Armor inflicts [color=#135213]33%[/color] more damage against armor.\n\nShatter gains [color=#135213]+5%[/color] chance to hit.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_mastery_hammer"
+  },
+  {
+   "id": "perk.head_hunter",
+   "name": "Head Hunter",
+   "icon": "ui/perks/perk_15.png",
+   "description": "Go for the head! Gain [color=#135213]+15%[/color] chance to hit the head for critical damage each time you hit the body. Bonus is reset upon hitting the head.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_head_hunter"
+  },
+  {
+   "id": "perk.hold_out",
+   "name": "Hold Out",
+   "icon": "ui/perks/perk_04.png",
+   "description": "Keep it together! Any injuries freshly suffered take effect only after combat ends, and no morale check will be triggered for this character when nearby allies panic and flee.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_hold_out"
+  },
+  {
+   "id": "perk.indomitable",
+   "name": "Indomitable",
+   "icon": "ui/perks/perk_30.png",
+   "description": "Unlocks the 'Indomitable' skill which grants a [color=#135213]50%[/color] damage reduction and immunity to being stunned, knocked back or grabbed for one turn.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_indomitable"
+  },
+  {
+   "id": "perk.killing_frenzy",
+   "name": "Killing Frenzy",
+   "icon": "ui/perks/perk_36.png",
+   "description": "Go into a killing frenzy! A kill increases all damage by [color=#135213]25%[/color] for 2 turns. Does not stack, but another kill will reset the timer.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_killing_frenzy"
+  },
+  {
+   "id": "perk.lone_wolf",
+   "name": "Lone Wolf",
+   "icon": "ui/perks/perk_61.png",
+   "description": "I work best alone. With no ally within 3 tiles of distance, gain a [color=#135213]15%[/color] bonus to Melee Skill, Ranged Skill, Melee Defense, Ranged Defense, and Resolve.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_lone_wolf"
+  },
+  {
+   "id": "perk.mastery.mace",
+   "name": "Mace Mastery",
+   "icon": "ui/perks/perk_43.png",
+   "description": "Master maces to beat your opponents into submission, armored or not. Skills build up [color=#8f1e1e]25%[/color] less Fatigue.\n\nKnock Out has a [color=#135213]100%[/color] chance to stun the target if not immune.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_mastery_mace"
+  },
+  {
+   "id": "perk.nimble",
+   "name": "Nimble",
+   "icon": "ui/perks/perk_29.png",
+   "description": "Specialize in light armor! By nimbly dodging or deflecting blows, gain the chance to convert any hits to glancing hits that inflict only half of their normal damage.\n\nThe chance to receive only a glancing hit scales between [color=#135213]100%[/color] with no penalty to Maximum Fatigue, and [color=#8f1e1e]0%[/color] at 50 or more penalty to Maximum Fatigue. The lighter your armor and weapons, the more you benefit.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_nimble"
+  },
+  {
+   "id": "perk.nine_lives",
+   "name": "Nine Lives",
+   "icon": "ui/perks/perk_07.png",
+   "description": "Once per battle, upon receiving a killing blow, survive instead with a few hitpoints left. The next hit is likely to kill you for good, of course.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_nine_lives"
+  },
+  {
+   "id": "perk.overwhelm",
+   "name": "Overwhelm",
+   "icon": "ui/perks/perk_62.png",
+   "description": "Learn to take advantage of your high initiative and prevent the enemy from attacking effectively by overwhelming them with your attacks!\n\nWith every attack, hit or miss, against an opponent that acts after you in the current round, inflict the 'Overwhelmed' status effect which lowers both Melee Skill and Ranged Skill by [color=#8f1e1e]10%[/color] for one turn.\n\nThe effect stacks with each attack, and can be applied to multiple targets at once with a single attack.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_overwhelm"
+  },
+  {
+   "id": "perk.pathfinder",
+   "name": "Pathfinder",
+   "icon": "ui/perks/perk_23.png",
+   "description": "Learn to move on difficult terrain. Action Point costs for movement on all terrain is reduced by [color=#8f1e1e]-1[/color] to a minimum of 2 Action Points per tile, and Fatigue cost is reduced to half. Changing height levels also has no additional Action Point cost anymore.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_pathfinder"
+  },
+  {
+   "id": "perk.mastery.polearm",
+   "name": "Polearm Mastery",
+   "icon": "ui/perks/perk_58.png",
+   "description": "Master polearms and keeping the enemy at bay. Skills build up [color=#8f1e1e]25%[/color] less Fatigue.\n\nRepel and Hook will now also stagger any target hit, moving it to the end of the turn order.\n\nReap gains [color=#135213]+5%[/color] chance to hit.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_mastery_polearm"
+  },
+  {
+   "id": "perk.quick_hands",
+   "name": "Quick Hands",
+   "icon": "ui/perks/perk_39.png",
+   "description": "Looking for this? Swapping items in battle becomes a free action with no Action Point cost once every turn.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_quick_hands"
+  },
+  {
+   "id": "perk.rally_the_troops",
+   "name": "Rally the Troops",
+   "icon": "ui/perks/perk_42.png",
+   "description": "Unlocks the 'Rally' skill which can rally fleeing allies, and raise morale of all nearby allies to a steady level. The higher the Resolve of the character using the skill, the higher the chance to succeed.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_rally_the_troops"
+  },
+  {
+   "id": "perk.reach_advantage",
+   "name": "Reach Advantage",
+   "icon": "ui/perks/perk_19.png",
+   "description": "Learn to use the superior reach of large weapons to keep the enemy from getting close enough to land a good hit.\n\nEach hit with a two-handed melee weapon adds a stack of Reach Advantage that increases your Melee Defense by [color=#135213]20%[/color], up to a maximum of 6 stacks, until this character's next turn. A single attack hitting multiple targets can add several stacks at once.\n\nIf you put away your weapon, you lose all stacks.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_reach_advantage"
+  },
+  {
+   "id": "perk.recover",
+   "name": "Recover",
+   "icon": "ui/perks/perk_54.png",
+   "description": "Unlocks the 'Recover' skill which allows for resting a turn in order to reduce accumulated Fatigue by [color=#8f1e1e]50%[/color].",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_recover"
+  },
+  {
+   "id": "perk.rotation",
+   "name": "Rotation",
+   "icon": "ui/perks/perk_11.png",
+   "description": "Unlocks the 'Rotation' skill which allows two characters to switch places while ignoring Zone of Control as long as neither character is stunned, rooted or otherwise disabled.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_rotation"
+  },
+  {
+   "id": "perk.shield_expert",
+   "name": "Shield Expert",
+   "icon": "ui/perks/perk_05.png",
+   "description": "Learn to better deflect hits to the side instead of blocking them head on.\n\nThe shield defense bonus is increased by [color=#135213]25%[/color]. This also applies to the additional defense bonus of the Shieldwall skill.\n\nAdditionally, shield damage received is reduced by [color=#8f1e1e]50%[/color] to a minimum of 1.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_shield_expert"
+  },
+  {
+   "id": "perk.mastery.spear",
+   "name": "Spear Mastery",
+   "icon": "ui/perks/perk_45.png",
+   "description": "Master fighting with spears and keeping the enemy at bay. Skills build up [color=#8f1e1e]25%[/color] less Fatigue.\n\nSpearwall is no longer disabled once an opponent manages to overcome it. Instead, Spearwall continues to give free attacks on any further opponent attempting to enter the Zone of Control.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_mastery_spear"
+  },
+  {
+   "id": "perk.steel_brow",
+   "name": "Steel Brow",
+   "icon": "ui/perks/perk_09.png",
+   "description": "Hits to the head no longer cause critical damage to this character, which also lowers the risk of sustaining debilitating head injuries significantly.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_steel_brow"
+  },
+  {
+   "id": "perk.student",
+   "name": "Student",
+   "icon": "ui/perks/perk_21.png",
+   "description": "Everything can be learned if you put your mind to it. Gain additional [color=#135213]20%[/color] experience from battle. At the eleventh character level, you gain an additional perk point and this perk becomes inert.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_student"
+  },
+  {
+   "id": "perk.mastery.sword",
+   "name": "Sword Mastery",
+   "icon": "ui/perks/perk_46.png",
+   "description": "Master the art of swordfighting and using your opponent's mistakes to your advantage. Skills build up [color=#8f1e1e]25%[/color] less Fatigue.\n\nRiposte no longer has a penalty to hitchance.\n\nSplit and Swing gain [color=#135213]+5%[/color] chance to hit.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_mastery_sword"
+  },
+  {
+   "id": "perk.taunt",
+   "name": "Taunt",
+   "icon": "ui/perks/perk_38.png",
+   "description": "Unlocks the 'Taunt' skill which makes the targeted opponent take offensive actions instead of defensive ones, and attack the taunting character over another, potentially more vulnerable one.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_taunt"
+  },
+  {
+   "id": "perk.mastery.throwing",
+   "name": "Throwing Mastery",
+   "icon": "ui/perks/perk_50.png",
+   "description": "Master throwing weapons to wound or kill the enemy before they even get close. Skills build up [color=#8f1e1e]25%[/color] less Fatigue.\n\nDamage is increased by [color=#135213]40%[/color] when attacking at 2 tiles of distance.\n\nDamage is increased by [color=#135213]20%[/color] when attacking at 3 tiles of distance.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_mastery_throwing"
+  },
+  {
+   "id": "perk.underdog",
+   "name": "Underdog",
+   "icon": "ui/perks/perk_60.png",
+   "description": "I'm used to it. Any defense malus due to being surrounded by opponents no longer applies to this character.",
+   "perkGroups": [],
+   "script": "scripts/skills/perks/perk_underdog"
+  }
+ ],
+ "tooltips": {}
+}
