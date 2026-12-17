@@ -2,6 +2,10 @@
  "defaultFamily": "vanilla",
  "families": [
   {
+   "id": "hardened",
+   "label": "Hardened"
+  },
+  {
    "id": "reforged",
    "label": "Reforged"
   },
@@ -11,6 +15,14 @@
   }
  ],
  "datasets": [
+  {
+   "id": "hardened-1.27.1",
+   "family": "hardened",
+   "version": "1.27.1",
+   "label": "Hardened 1.27.1",
+   "generated": "2026-12-17T20:30:16+00:00",
+   "formatVersion": 1
+  },
   {
    "id": "reforged-0.9.3",
    "family": "reforged",
