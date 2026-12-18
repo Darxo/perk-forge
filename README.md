@@ -23,6 +23,12 @@ This is the deployed website: a copy of the website source plus all published da
 
 The source code (the in-game export mod, the data builder and the website) is in [perk-forge-tools](https://github.com/Darxo/perk-forge-tools). Issues and suggestions belong there.
 
+## License
+
+Perk Forge's code (the mod, the Python scripts and the website) is licensed under the [Zero-Money License](LICENSE.md): CC BY-NC-SA 4.0 with additional terms. You may copy, change and share it with credit and under the same license, but not earn money with it: no sales, no ads, no paid access and no donations, also for changed versions and copies of the website. Videos, streams, guides, articles and images made with or about Perk Forge may be monetized.
+
+Perk texts, icons and other game content in the datasets are not covered; see Credits.
+
 ## Credits
 
 Battle Brothers © Overhype Studios. Perk texts and icons in `data/` belong to Overhype Studios and to the authors of the respective mods. This is a fan project, not affiliated with Overhype Studios.
