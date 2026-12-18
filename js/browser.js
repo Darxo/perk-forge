@@ -1,10 +1,10 @@
 // Perk Browser: every perk of the dataset as cards (List) or in its perk group trees (Trees), with search and filters.
 // View, search and filters are kept in the URL, so a filtered view can be shared; ?perk=<id> pins that perk in the panel.
 import { startPage } from "./core/page.js";
-import { perkCard, perkTile } from "./core/perkview.js";
-import { showPerk } from "./core/panel.js";
+import { perkCard, perkTile, image } from "./core/perkview.js";
+import { showPerk, perkNodes } from "./core/panel.js";
 import { PerkIndex, OUTSIDE } from "./core/filters.js";
-import { searchInput, filterSelects, switchButtons } from "./core/controls.js";
+import { button, searchInput, filterSelects, switchButtons } from "./core/controls.js";
 import { el } from "./core/dom.js";
 
 startPage({
@@ -78,16 +78,12 @@ function toolbar(ds, index, state, update) {
 		}));
 	}
 	bar.append(...filterSelects(index, state, update));
-
-	const reset = el("button", "control", "Reset");
-	reset.type = "button";
-	reset.addEventListener("click", () => {
+	bar.append(button("Reset", () => {
 		Object.assign(state, { query: "", group: "", section: "", requirement: "" });
 		search.value = "";
 		for (const select of bar.querySelectorAll("select")) select.value = "";
 		update();
-	});
-	bar.append(reset);
+	}));
 	return bar;
 }
 
@@ -149,13 +145,7 @@ function treesView(ds, index) {
 function groupRow(ds, group, label, tiers) {
 	const name = el("div", "tree-group-name");
 	name.dataset.group = group.id;	// hover: the game's perk group tooltip
-	const src = ds.gfx(group.icon);
-	if (src) {
-		const icon = el("img", "tree-icon");
-		icon.alt = "";
-		icon.src = src;
-		name.append(icon);
-	}
+	if (ds.gfx(group.icon)) name.append(image(ds, group.icon, "", "tree-icon"));
 	name.append(el("span", "tt-link", label));
 
 	const row = el("div", "tree-row", name);
@@ -209,8 +199,6 @@ function openLinkedPerk(ds, list) {
 	if (!perk) return;
 	if (list.entries.some(e => e.perk === perk && e.outside)) list.other.open = true;
 	showPerk(ds, perk);
-	const key = CSS.escape(perk.id);
-	const target = [...document.querySelectorAll(`[data-perk-id="${key}"], .perk-tile[data-perk="${key}"]`)]
-		.find(node => node.offsetParent);	// the first one that is visible
+	const target = [...perkNodes(perk.id)].find(node => node.offsetParent);	// the first one that is visible
 	target?.scrollIntoView({ block: "center" });
 }

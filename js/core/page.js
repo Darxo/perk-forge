@@ -1,21 +1,23 @@
-// Shared setup of every page: dataset from the URL, header, footer, tooltips, detail panel, errors
+// Shared setup of every page: dataset from the URL, header, footer, tooltips, detail panel, dropdown menus, errors
 import { loadIndex, pickDatasetId, loadDataset } from "./data.js";
 import { initTooltips } from "./tooltip.js";
 import { tooltipResolver } from "./perkview.js";
 import { fillHeader } from "./header.js";
 import { initPanel } from "./panel.js";
-import { el } from "./dom.js";
+import { el, link } from "./dom.js";
 
 // The dataset this browser used last: a visit without ?ds= continues with it (first visit: datasets.json's default)
 const LAST_DATASET_KEY = "perkforge.dataset";
 
-// Source repository, and the license of the deployed site (it covers the site's data/ folder too), linked in the footer
-const SOURCE_URL = "https://github.com/Darxo/perk-forge-tools";
-const LICENSE_URL = "https://github.com/Darxo/perk-forge/blob/main/LICENSE.md";
+// Repositories: the source (website code, mod, scripts) and the deployed site (datasets, its license, which covers data/ too)
+export const SOURCE_URL = "https://github.com/Darxo/perk-forge-tools";
+export const SITE_REPO_URL = "https://github.com/Darxo/perk-forge";
+const LICENSE_URL = `${SITE_REPO_URL}/blob/main/LICENSE.md`;
 
 // tool: ID from TOOLS (null for the start page). render({ ds, index, main }) builds the page content
 export async function startPage({ tool = null, title = null, render }) {
 	const main = document.getElementById("main");
+	initDropdowns();
 	try {
 		const index = await loadIndex();
 		const requested = new URLSearchParams(location.search).get("ds");
@@ -24,7 +26,7 @@ export async function startPage({ tool = null, title = null, render }) {
 
 		document.title = [title, ds.entry.label, "Perk Forge"].filter(Boolean).join(" – ");
 		fillHeader(document.getElementById("site-header"), index, ds, tool);
-		fillFooter(document.getElementById("site-footer"), ds);
+		fillFooter(document.getElementById("site-footer"));
 		initTooltips(tooltipResolver(ds));
 		initPanel(ds);
 
@@ -33,9 +35,40 @@ export async function startPage({ tool = null, title = null, render }) {
 			main.prepend(el("p", "notice", `Dataset "${requested}" is not available. Showing ${ds.entry.label} instead.`));
 		}
 	} catch (error) {
-		console.error(error);
-		main.replaceChildren(el("pre", "error", error.message ?? String(error)));
+		showError(main, error);
 	}
+}
+
+// Pages that show several datasets (Compare). render({ index, main, fallbackId }) loads its datasets, sets up the tooltips
+// and returns the dataset the navigation links carry; fallbackId is the dataset the other pages would show.
+// No dataset switcher, no detail panel, and the "last used" dataset stays untouched
+export async function startMultiPage({ tool, title, render }) {
+	const main = document.getElementById("main");
+	initDropdowns();
+	try {
+		const index = await loadIndex();
+		const navDs = await render({ index, main, fallbackId: pickDatasetId(index, readLastDataset()) });
+		document.title = `${title} – Perk Forge`;
+		fillHeader(document.getElementById("site-header"), index, navDs, tool, { datasetControls: false });
+		fillFooter(document.getElementById("site-footer"));
+	} catch (error) {
+		showError(main, error);
+	}
+}
+
+// Dropdown menus are <details class="dropdown"> (mod list, tier list menus): a click outside an open one closes it.
+// Collapsible sections are <details> too, without the class: they stay open
+function initDropdowns() {
+	document.addEventListener("click", event => {
+		for (const menu of document.querySelectorAll("details.dropdown[open]")) {
+			if (!menu.contains(event.target)) menu.open = false;
+		}
+	});
+}
+
+function showError(main, error) {
+	console.error(error);
+	main.replaceChildren(el("pre", "error", error.message ?? String(error)));
 }
 
 // Storage may be disabled (private modes, settings): then every visit starts with the default
@@ -55,15 +88,11 @@ function rememberDataset(id) {
 	}
 }
 
-function fillFooter(footer, ds) {
-	const source = [`Data: ${ds.entry.label}`];
-	if (ds.generated) source.push(`exported ${ds.generated.slice(0, 10)}`);
-	if (ds.gameVersion) source.push(`Battle Brothers ${ds.gameVersion}`);
-
+// The same on every page: the header shows the dataset
+function fillFooter(footer) {
 	footer.replaceChildren(
-		el("p", null, source.join(", ")),
 		el("p", null, "Battle Brothers © Overhype Studios. Perk texts and icons belong to Overhype Studios "
-			+ "and to the authors of the mods in this dataset. Perk Forge is a fan project, not affiliated with Overhype Studios."),
+			+ "and to the authors of the mods that add or change them. Perk Forge is a fan project, not affiliated with Overhype Studios."),
 		el("p", null, [
 			"Perk Forge is free and stays free: its ",
 			link(SOURCE_URL, "source code"),
@@ -73,10 +102,4 @@ function fillFooter(footer, ds) {
 				+ "but no ads, no paid access and no donations, also for copies.",
 		]),
 	);
-}
-
-function link(href, text) {
-	const a = el("a", null, text);
-	a.href = href;
-	return a;
 }

@@ -1,11 +1,13 @@
 // Notes of a tier list (FRONTEND_PLAN.md, "Tier List Maker"): shown as text with perk links, edited in a text field.
 // Perk references are stored as [@<perk ID>], so they survive renames and other datasets (Hardened shows the same ID
 // as "Shockwave", Reforged as "Concussive Strikes"). While editing they read [Name]; typing "[" suggests perks.
+import { button } from "../core/controls.js";
+import { image } from "../core/perkview.js";
 import { el } from "../core/dom.js";
 
 export const NOTE_MAX = 2000;	// characters per note
 const SUGGESTIONS = 8;
-export const REF = /\[@([^\]\s]+)\]/g;	// stored form; also used by png.js
+export const REF = /\[@([^\]\s]+)\]/g;	// stored form; also used by png.js and share.js
 const NAMED = /\[([^\[\]\n]+)\]/g;	// editing form
 const OPEN_REF = /\[([^\[\]\n]{0,40})$/;	// an unfinished [Name before the caret
 
@@ -19,8 +21,8 @@ export function noteField(ds, { value, className, addLabel, placeholder, onInput
 		root.classList.remove("is-editing");
 		root.classList.toggle("is-empty", !current);
 		root.replaceChildren(...current
-			? [el("div", "note-text", renderNote(ds, current)), smallButton("edit", edit, "note-edit")]
-			: [smallButton(addLabel, edit, "note-add")]);
+			? [el("div", "note-text", renderNote(ds, current)), button("edit", edit, "note-edit")]
+			: [button(addLabel, edit, "note-add")]);
 	};
 
 	const edit = () => {
@@ -135,13 +137,7 @@ function attachSuggestions(ds, area) {
 	const render = () => {
 		box.replaceChildren(...items.map((perk, i) => {
 			const item = el("li", i === active ? "active" : null);
-			const src = ds.gfx(perk.icon);
-			if (src) {
-				const icon = el("img");
-				icon.alt = "";
-				icon.src = src;
-				item.append(icon);
-			}
+			if (ds.gfx(perk.icon)) item.append(image(ds, perk.icon, "", null));
 			item.append(perk.name);
 			item.addEventListener("mousedown", event => event.preventDefault());	// keep the focus in the text field
 			item.addEventListener("click", () => pick(i));
@@ -190,11 +186,4 @@ function attachSuggestions(ds, area) {
 		action();
 	});
 	return box;
-}
-
-function smallButton(label, onClick, className) {
-	const node = el("button", className, label);
-	node.type = "button";
-	node.addEventListener("click", onClick);
-	return node;
 }

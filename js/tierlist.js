@@ -8,20 +8,18 @@ import { perkTile } from "./core/perkview.js";
 import { closeTooltips, setTooltipCompanion } from "./core/tooltip.js";
 import { setPanelExtension } from "./core/panel.js";
 import { PerkIndex, OUTSIDE } from "./core/filters.js";
-import { searchInput, filterSelects, switchButtons } from "./core/controls.js";
+import { button, searchInput, filterSelects, switchButtons } from "./core/controls.js";
 import { datasetUrl } from "./core/tools.js";
 import { el } from "./core/dom.js";
 import * as model from "./tierlist/model.js";
 import * as storage from "./tierlist/storage.js";
 import { noteField, renderNote } from "./tierlist/notes.js";
 import { DISCORD_LIMIT, ShareError, isShareHash, shareUrl, listFromHash, listToJson, listFromJson } from "./tierlist/share.js";
-import { tierListPng, readableText } from "./tierlist/png.js";
+import { tierListPng, readableText, labelSize, LABEL_MAX } from "./tierlist/png.js";
 
 const SAVE_DELAY = 400;	// ms after the last change
 const STATUS_TIME = 5000;	// ms a message next to "Copy link" stays
 const DOCK_MIN = 120;	// px
-const LABEL_MAX = 26;	// px, tier label font size; long labels shrink down to LABEL_MIN
-const LABEL_MIN = 11;
 const PREF_DEFAULTS = { poolMode: "grouped", includeOutside: false, dockHeight: 300, dockOpen: true };
 
 startPage({
@@ -94,11 +92,6 @@ class TierListPage {
 		setTooltipCompanion(anchor => this.noteTooltip(anchor.dataset.perk));
 		setPanelExtension(perk => this.panelNote(perk));
 
-		document.addEventListener("click", event => {	// a click elsewhere closes open menus
-			for (const menu of document.querySelectorAll("details.tier-menu[open], details.list-menu[open]")) {
-				if (!menu.contains(event.target)) menu.open = false;
-			}
-		});
 		window.addEventListener("resize", () => this.applyDock());
 		window.addEventListener("pagehide", () => this.flush());
 
@@ -107,17 +100,17 @@ class TierListPage {
 		this.updateLinkLength();
 	}
 
-	// Toolbar: "My tier lists", new, duplicate, delete; sharing on the right
+	// Toolbar: "My tier lists", new, duplicate, delete; sharing on the right. The menus are dropdowns (page.js closes them)
 	toolbar() {
 		const popup = el("div", "list-popup parchment");
-		const menu = el("details", "list-menu", [el("summary", "control", "My tier lists ▾"), popup]);
+		const menu = el("details", "list-menu dropdown", [el("summary", "control", "My tier lists ▾"), popup]);
 		menu.addEventListener("toggle", () => {
 			if (menu.open) this.fillListMenu(popup);
 		});
 
 		this.linkLength = el("span", "link-length");
 		this.linkStatus = el("span", "link-status");
-		const jsonMenu = el("details", "list-menu json-menu", [
+		const jsonMenu = el("details", "list-menu json-menu dropdown", [
 			el("summary", "control", "JSON ▾"),
 			el("div", "list-popup menu-actions parchment", [
 				button("Export as file", () => this.exportJson()),
@@ -424,7 +417,7 @@ class TierListPage {
 
 		const summary = el("summary", null, "⋮");
 		summary.title = "Row options";
-		return el("details", "tier-menu", [
+		return el("details", "tier-menu dropdown", [
 			summary,
 			el("div", "tier-menu-popup parchment", [el("label", "tier-color", ["Color", color]), up, down, remove]),
 		]);
@@ -714,24 +707,14 @@ function paint(head, color) {
 	head.style.color = readableText(color);
 }
 
-// A tier label shrinks to fit its box: text width grows linearly with the font size, so one measurement gives the size.
-// Below LABEL_MIN the text would be unreadable; longer labels then scroll inside the box
+// A tier label shrinks to fit its box (png.js labelSize, like in the PNG); longer labels then scroll inside the box
 const measure = document.createElement("canvas").getContext("2d");
 
 function fitLabel(input) {
 	const style = getComputedStyle(input);
 	const room = input.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight) - 2;
 	measure.font = `${style.fontWeight} ${LABEL_MAX}px ${style.fontFamily}`;
-	const width = measure.measureText(input.value || input.placeholder).width;
-	const size = width > room ? Math.max(LABEL_MIN, Math.floor((LABEL_MAX * room) / width)) : LABEL_MAX;
-	input.style.fontSize = `${size}px`;
-}
-
-function button(label, onClick, className = "control") {
-	const node = el("button", className, label);
-	node.type = "button";
-	node.addEventListener("click", onClick);
-	return node;
+	input.style.fontSize = `${labelSize(measure.measureText(input.value || input.placeholder).width, room)}px`;
 }
 
 function checkbox(label, checked, onChange) {
