@@ -1,11 +1,12 @@
 # Battle Brothers Perk Forge
 
-A website about the perks of [Battle Brothers](https://store.steampowered.com/app/365360/Battle_Brothers/), for the unmodded game and for mods like Reforged.
+A website about the perks of [Battle Brothers](https://store.steampowered.com/app/365360/Battle_Brothers/), for the unmodded game and for mods like Reforged and Hardened.
 
 **Website: <https://Darxo.github.io/perk-forge/>**
 
 - **Perk Browser**: every perk with its full in-game description and nested tooltips. Search, filters, and a view of all perk trees
 - **Tier List Maker**: rank perks by drag & drop, add notes, share a list as a link, a JSON file or a PNG image
+- **Compare**: 2 or 3 datasets side by side, e.g. two versions of a mod, or Reforged next to Hardened. Differences are highlighted and can be listed as text
 
 Each dataset is one mod setup at one version, exported from the running game, so the texts are exactly what the game shows.
 
