@@ -99,6 +99,15 @@
    "formatVersion": 1
   },
   {
+   "id": "vanilla-1.1.0.8-4818a55d",
+   "family": "vanilla",
+   "version": "1.1.0.8",
+   "variant": "4818a55d",
+   "label": "Vanilla 1.1.0.8",
+   "generated": "2026-12-19T10:22:51+00:00",
+   "formatVersion": 2
+  },
+  {
    "id": "vanilla-1.1.0.8",
    "family": "vanilla",
    "version": "1.1.0.8",
