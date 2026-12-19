@@ -16,6 +16,15 @@
  ],
  "datasets": [
   {
+   "id": "hardened-1.27.1-f49d00fa",
+   "family": "hardened",
+   "version": "1.27.1",
+   "variant": "f49d00fa",
+   "label": "Hardened 1.27.1",
+   "generated": "2026-12-19T00:37:02+00:00",
+   "formatVersion": 2
+  },
+  {
    "id": "hardened-1.27.1",
    "family": "hardened",
    "version": "1.27.1",
