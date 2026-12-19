@@ -50,6 +50,15 @@
    "formatVersion": 1
   },
   {
+   "id": "vanilla-1.5.2.3-44f5b01e",
+   "family": "vanilla",
+   "version": "1.5.2.3",
+   "variant": "44f5b01e",
+   "label": "Vanilla 1.5.2.3",
+   "generated": "2026-12-19T01:31:00+00:00",
+   "formatVersion": 2
+  },
+  {
    "id": "vanilla-1.5.2.3",
    "family": "vanilla",
    "version": "1.5.2.3",
