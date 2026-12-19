@@ -70,6 +70,15 @@
    "formatVersion": 1
   },
   {
+   "id": "vanilla-1.5.1.8-f7b5e133",
+   "family": "vanilla",
+   "version": "1.5.1.8",
+   "variant": "f7b5e133",
+   "label": "Vanilla 1.5.1.8",
+   "generated": "2026-12-19T11:34:28+00:00",
+   "formatVersion": 2
+  },
+  {
    "id": "vanilla-1.5.0.15-d1043889",
    "family": "vanilla",
    "version": "1.5.0.15",
