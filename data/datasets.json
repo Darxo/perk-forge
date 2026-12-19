@@ -3,15 +3,18 @@
  "families": [
   {
    "id": "hardened",
-   "label": "Hardened"
+   "label": "Hardened",
+   "versionFrom": "mod_hardened"
   },
   {
    "id": "reforged",
-   "label": "Reforged"
+   "label": "Reforged",
+   "versionFrom": "mod_reforged"
   },
   {
    "id": "vanilla",
-   "label": "Vanilla"
+   "label": "Vanilla",
+   "versionFrom": null
   }
  ],
  "datasets": [
