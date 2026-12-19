@@ -13,9 +13,9 @@ startPage({
 			el("p", "page-intro", "Tools around the perks of Battle Brothers. Every perk is shown exactly as the game shows it, "
 				+ "with full descriptions, nested tooltips and perk groups, for each supported mod setup."),
 			tools,
+			feedback(),
 			el("h2", "section-title", "Datasets"),
 			datasetList(index, ds),
-			feedback(),
 		);
 	},
 });
@@ -29,15 +29,21 @@ function toolTile(tool, ds) {
 	return tile;
 }
 
-// Every dataset, grouped by family; each opens the Perk Browser
+// Every dataset, grouped by family, with its format, mod hash and build date (as the build dropdown names it); each opens
+// the Perk Browser. Datasets in a format this site cannot read are greyed out, without a link
 function datasetList(index, ds) {
 	const box = el("div", "dataset-families");
 	for (const family of index.families) {
 		const list = el("ul");
 		for (const entry of index.datasets.filter(d => d.family === family.id)) {
-			const entryLink = el("a", entry.id === ds.entry.id ? "current" : null, entry.label);
-			entryLink.href = datasetUrl("browser.html", entry.id);
-			list.append(el("li", null, [entryLink, ` · ${entry.generated.slice(0, 10)}`]));
+			const details = ` · f${entry.formatVersion} · ${entry.buildName}`;
+			if (entry.readable) {
+				const entryLink = el("a", entry.id === ds.entry.id ? "current" : null, entry.release);
+				entryLink.href = datasetUrl("browser.html", entry.id);
+				list.append(el("li", null, [entryLink, details]));
+			} else {
+				list.append(el("li", "unreadable", [entry.release, details, " (not supported by this site)"]));
+			}
 		}
 		const section = el("section", "dataset-family");
 		section.append(el("h3", null, family.label), list);

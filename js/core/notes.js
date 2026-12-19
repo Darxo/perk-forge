@@ -1,13 +1,14 @@
-// Notes of a tier list (FRONTEND_PLAN.md, "Tier List Maker"): shown as text with perk links, edited in a text field.
-// Perk references are stored as [@<perk ID>], so they survive renames and other datasets (Hardened shows the same ID
-// as "Shockwave", Reforged as "Concussive Strikes"). While editing they read [Name]; typing "[" suggests perks.
-import { button } from "../core/controls.js";
-import { image } from "../core/perkview.js";
-import { el } from "../core/dom.js";
+// Notes with perk links (the tier list's notes, the planner's description and perk notes): shown as text with perk links,
+// edited in a text field. Perk references are stored as [@<perk ID>], so they survive renames and other datasets
+// (Hardened shows the same ID as "Shockwave", Reforged as "Concussive Strikes"). While editing they read [Name];
+// typing "[" suggests perks.
+import { button } from "./controls.js";
+import { image } from "./perkview.js";
+import { el } from "./dom.js";
 
 export const NOTE_MAX = 2000;	// characters per note
 const SUGGESTIONS = 8;
-export const REF = /\[@([^\]\s]+)\]/g;	// stored form; also used by png.js and share.js
+export const REF = /\[@([^\]\s]+)\]/g;	// stored form; also used by core/png.js and core/share.js
 const NAMED = /\[([^\[\]\n]+)\]/g;	// editing form
 const OPEN_REF = /\[([^\[\]\n]{0,40})$/;	// an unfinished [Name before the caret
 
@@ -68,6 +69,28 @@ export function noteField(ds, { value, className, addLabel, placeholder, onInput
 
 	show();
 	return root;
+}
+
+// The mark of a perk with a note: a small page with a folded corner and text lines, drawn as SVG (look: site.css)
+const SVG = "http://www.w3.org/2000/svg";
+
+export function noteIcon(className) {
+	const svg = document.createElementNS(SVG, "svg");
+	svg.setAttribute("viewBox", "0 0 10 12");
+	svg.setAttribute("class", className ? `note-icon ${className}` : "note-icon");
+	svg.setAttribute("aria-hidden", "true");
+	const shapes = [
+		["note-page", "M1 .5H6.5L9.5 3.5V11.5H1Z"],	// the sheet
+		["note-fold", "M6.5 .5V3.5H9.5Z"],	// its folded corner
+		["note-lines", "M2.8 6H7.7M2.8 7.9H7.7M2.8 9.8H6"],	// the text
+	];
+	for (const [part, d] of shapes) {
+		const path = document.createElementNS(SVG, "path");
+		path.setAttribute("class", part);
+		path.setAttribute("d", d);
+		svg.append(path);
+	}
+	return svg;
 }
 
 // Stored note -> DOM: text with perk links (hover: perk tooltip, click: detail panel). Line breaks via CSS pre-wrap

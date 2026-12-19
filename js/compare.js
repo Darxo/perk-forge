@@ -1,8 +1,9 @@
 // Compare: 2 or 3 datasets side by side, one row per perk, filtered by status: missing, different or equal (FRONTEND_PLAN.md, "Compare").
 // ?ds=<id>,<id>[,<id>] in column order. A single ID (navigation links carry the current dataset) builds the default columns:
-// the next older version of its family, the dataset, the newest version of its family. &perk=<id> scrolls to that perk.
+// the dataset, then the newest dataset of its family (itself if it is the newest; never a single column). &perk=<id>
+// scrolls to that perk.
 import { startMultiPage } from "./core/page.js";
-import { loadDataset } from "./core/data.js";
+import { loadDataset, findDataset, newestDataset } from "./core/data.js";
 import { initTooltips } from "./core/tooltip.js";
 import { perkCard, tooltipResolver } from "./core/perkview.js";
 import { datasetSwitcher, modList } from "./core/header.js";
@@ -16,9 +17,10 @@ import { summaryStrip } from "./compare/summary.js";
 const MAX_COLUMNS = 3;
 const HIGHLIGHT_KEY = "perkforge.compare.highlight";
 const SUMMARY_KEY = "perkforge.compare.summary";
+const STATUS_KEY = "perkforge.compare.status.";	// + status ID, in sessionStorage
 
 // Row status, the first that applies: a dataset lacks the perk; the present perks differ; all equal.
-// checked: the default of its checkbox; not remembered, every visit starts with it
+// checked: the default of its checkbox; changes are remembered for the session only (statusFilter)
 const STATUSES = [
 	{ id: "missing", label: "Missing", checked: true },
 	{ id: "different", label: "Different", checked: true },
@@ -31,7 +33,7 @@ startMultiPage({
 	async render({ index, main, fallbackId }) {
 		const { ids, unknown } = readColumns(index, fallbackId);
 		const datasets = await Promise.all(ids.map(id => loadDataset(index, id)));
-		const comparison = datasets.length > 1 ? new Comparison(datasets) : null;
+		const comparison = new Comparison(datasets);
 
 		// Cards carry their dataset (data-ds) and tooltips take it over from their link, so every link resolves in its own dataset.
 		// A trail of tooltips starts at a link in a row: that row's columns are compared all along the trail.
@@ -69,12 +71,6 @@ startMultiPage({
 			...unknown.map(id => el("p", "notice", `Dataset "${id}" is not available.`)),
 		);
 
-		if (datasets.length < 2) {
-			view.append(el("p", "status", "Choose a second dataset to compare with."));
-			main.append(el("div", "compare-toolbar", addColumn(index, ids)), view);
-			return datasets[0];
-		}
-
 		// One list, sorted by the name in the leftmost column that has the perk (names may differ between datasets).
 		// Rows are built when first shown: equal perks, hidden by default, cost nothing until asked for
 		const entries = comparison.perkRows().map(entry => ({
@@ -90,7 +86,7 @@ startMultiPage({
 		const outsideList = el("div", "compare-list");
 		const outsideSummary = el("summary");
 		const outsideSection = el("details", "compare-outside", [outsideSummary, outsideList]);
-		const empty = el("p", "status");
+		const empty = el("p", "status compare-empty");
 		view.append(empty, list, outsideSection);
 
 		const filters = new Map(STATUSES.map(status => [status.id, statusFilter(status)]));
@@ -132,7 +128,6 @@ startMultiPage({
 			update();
 		});
 		const toolbar = el("div", "compare-toolbar", [search, ...Array.from(filters.values(), f => f.element)]);
-		if (ids.length < MAX_COLUMNS) toolbar.append(addColumn(index, ids));
 		const switches = el("div", "compare-toolbar", [
 			bodyToggle("Highlight differences", "highlight-diff", HIGHLIGHT_KEY, true),
 			bodyToggle("Show summary", "show-summary", SUMMARY_KEY, false),
@@ -144,28 +139,27 @@ startMultiPage({
 	},
 });
 
-// Dataset IDs of the columns. Fewer than 2 known IDs: the default columns around the first one (or the fallback),
-// written into the link so it shows what is on the page
+// Dataset IDs of the columns. An old ID finds the build of its family and version (findDataset); IDs with no readable
+// dataset are reported. Fewer than 2 found: the default columns around the first one (or the fallback).
+// The link is rewritten whenever it differs, so it shows what is on the page
 function readColumns(index, fallbackId) {
 	const params = new URLSearchParams(location.search);
 	const requested = (params.get("ds") ?? "").split(",").filter(Boolean);
-	const exists = id => index.datasets.some(d => d.id === id);
-	const unknown = requested.filter(id => !exists(id));
-	const known = requested.filter(exists).slice(0, MAX_COLUMNS);
-	if (known.length > 1) return { ids: known, unknown };
+	const found = requested.map(id => findDataset(index, id)?.id ?? null);
+	const unknown = requested.filter((_, i) => !found[i]);
+	const known = found.filter(Boolean).slice(0, MAX_COLUMNS);
 
-	const ids = defaultColumns(index, known[0] ?? fallbackId);
-	history.replaceState(null, "", columnsUrl(ids, params.get("perk")));
+	const ids = known.length > 1 ? known : defaultColumns(index, known[0] ?? fallbackId);
+	if (ids.join(",") !== requested.join(",")) history.replaceState(null, "", columnsUrl(ids, params.get("perk")));
 	return { ids, unknown };
 }
 
-// Old to new: the next older version of its family, the dataset, the newest version of its family (skipping any between).
-// The only version of its family stays alone
+// Two columns: the dataset left, the newest readable dataset of its family right (newest version, newest build). Already
+// the newest: itself on the right too. Nothing differs then, but two columns invite choosing another dataset in one of them
 function defaultColumns(index, id) {
 	const entry = index.datasets.find(d => d.id === id);
-	const versions = index.datasets.filter(d => d.family === entry.family);	// newest first
-	const at = versions.indexOf(entry);
-	return [versions[at + 1], entry, at > 0 ? versions[0] : null].filter(Boolean).map(d => d.id);
+	const newest = newestDataset(index, d => d.family === entry.family) ?? entry;
+	return [entry.id, newest.id];
 }
 
 // Relative link: only the query changes. Commas stay readable
@@ -191,31 +185,30 @@ function columnHeads(index, ids, datasets) {
 		head.append(modList(ds));
 		heads.append(head);
 	});
+	if (ids.length < MAX_COLUMNS) {
+		heads.firstChild.append(addButton("left", () => showColumns([ids[0], ...ids])));
+		heads.lastChild.append(addButton("right", () => showColumns([...ids, ids.at(-1)])));
+	}
 	return heads;
 }
 
-// Dropdown of every dataset, grouped by family; choosing one adds it as the rightmost column
-function addColumn(index, ids) {
-	const select = el("select", "control");
-	select.setAttribute("aria-label", "Add a dataset");
-	select.append(new Option("+ Add dataset", ""));
-	for (const family of index.families) {
-		const group = el("optgroup");
-		group.label = family.label;
-		for (const d of index.datasets.filter(d => d.family === family.id)) group.append(new Option(d.label, d.id));
-		select.append(group);
-	}
-	select.addEventListener("change", () => {
-		if (select.value) showColumns([...ids, select.value]);
-	});
-	return select;
+// "+" beside the outer column heads: adds a third column at that end, a copy of its neighbour, to be switched in its dropdowns.
+// Never in the middle
+function addButton(side, add) {
+	const plus = button("+", add, `control compare-add compare-add-${side}`);
+	plus.title = `Add a column on the ${side}`;
+	return plus;
 }
 
 // Checkbox of one row status; its label text gets the count of matching rows
-function statusFilter({ label, checked }) {
+// Remembered for the session (sessionStorage): switching a column loads the page anew and keeps them; a new tab starts
+// with the defaults, so an unticked Different never hides differences for good
+function statusFilter({ id, label, checked }) {
+	const key = STATUS_KEY + id;
 	const box = el("input");
 	box.type = "checkbox";
-	box.checked = checked;
+	box.checked = readSwitch(key, checked, "sessionStorage");
+	box.addEventListener("change", () => saveSwitch(key, box.checked, "sessionStorage"));
 	const text = document.createTextNode(label);
 	return { box, text, label, element: el("label", "compare-toggle", [box, text]) };
 }
@@ -235,25 +228,27 @@ function bodyToggle(label, className, key, fallback) {
 	return el("label", "compare-toggle", [box, label]);
 }
 
-// The fallback unless switched; storage may be disabled (private modes, settings)
-function readSwitch(key, fallback) {
+// The fallback unless switched; storage may be disabled (private modes, settings), so even reaching it is tried.
+// area: "localStorage" (remembered) or "sessionStorage" (for the session)
+function readSwitch(key, fallback, area = "localStorage") {
 	try {
-		const value = localStorage.getItem(key);
+		const value = window[area].getItem(key);
 		return value === null ? fallback : value === "1";
 	} catch {
 		return fallback;
 	}
 }
 
-function saveSwitch(key, on) {
+function saveSwitch(key, on, area = "localStorage") {
 	try {
-		localStorage.setItem(key, on ? "1" : "0");
+		window[area].setItem(key, on ? "1" : "0");
 	} catch {
 		// not remembered; the next visit starts with the default
 	}
 }
 
-// Outside the perk trees in every dataset that has the perk and has perk groups (Vanilla has none: it does not count either way)
+// Outside the perk trees in every dataset that has the perk and has perk groups
+// (Vanilla before format 2 has none: it does not count either way)
 function isOutside(datasets, perks) {
 	const inTrees = perks.flatMap((perk, i) => perk && datasets[i].hasPerkGroups ? [datasets[i].isTreePerk(perk)] : []);
 	return inTrees.length > 0 && !inTrees.includes(true);
