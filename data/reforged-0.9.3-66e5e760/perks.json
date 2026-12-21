@@ -1,6 +1,6 @@
 {
  "formatVersion": 2,
- "generated": "2026-12-19T01:23:08+00:00",
+ "generated": "2026-12-21T03:26:58+00:00",
  "gameVersion": "1.5.2.3",
  "dataset": {
   "id": "reforged-0.9.3-66e5e760",
@@ -6929,7 +6929,7 @@
      "id": 20,
      "type": "text",
      "icon": "ui/icons/special.png",
-     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/shoot_bolt,itemId:113651339,entityId:default]Shoot Bolt[/tooltip] ([color=#135213]3[/color], [color=#8f1e1e]5[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/reload_bolt,itemId:113651339,entityId:default]Reload[/tooltip] ([color=#135213]4[/color], [color=#8f1e1e]18[/color])\n"
+     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/shoot_bolt,itemId:114088386,entityId:default]Shoot Bolt[/tooltip] ([color=#135213]3[/color], [color=#8f1e1e]5[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/reload_bolt,itemId:114088386,entityId:default]Reload[/tooltip] ([color=#135213]4[/color], [color=#8f1e1e]18[/color])\n"
     }
    ]
   },
@@ -7007,7 +7007,7 @@
      "id": 20,
      "type": "text",
      "icon": "ui/icons/special.png",
-     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/fire_handgonne_skill,itemId:113648756,entityId:default]Fire Handgonne[/tooltip] ([color=#135213]3[/color], [color=#8f1e1e]5[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/reload_handgonne_skill,itemId:113648756,entityId:default]Reload[/tooltip] ([color=#135213]9[/color], [color=#8f1e1e]22[/color])\n"
+     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/fire_handgonne_skill,itemId:114086055,entityId:default]Fire Handgonne[/tooltip] ([color=#135213]3[/color], [color=#8f1e1e]5[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/reload_handgonne_skill,itemId:114086055,entityId:default]Reload[/tooltip] ([color=#135213]9[/color], [color=#8f1e1e]22[/color])\n"
     }
    ]
   },
@@ -7085,7 +7085,7 @@
      "id": 20,
      "type": "text",
      "icon": "ui/icons/special.png",
-     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/shoot_bolt,itemId:113646369,entityId:default]Shoot Bolt[/tooltip] ([color=#135213]3[/color], [color=#8f1e1e]5[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/reload_bolt,itemId:113646369,entityId:default]Reload[/tooltip] ([color=#135213]5[/color], [color=#8f1e1e]20[/color])\n"
+     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/shoot_bolt,itemId:80263628,entityId:default]Shoot Bolt[/tooltip] ([color=#135213]3[/color], [color=#8f1e1e]5[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/reload_bolt,itemId:80263628,entityId:default]Reload[/tooltip] ([color=#135213]5[/color], [color=#8f1e1e]20[/color])\n"
     }
    ]
   },
@@ -7181,7 +7181,7 @@
      "id": 20,
      "type": "text",
      "icon": "ui/icons/special.png",
-     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/strike_skill,itemId:113636708,entityId:default]Strike[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]15[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/split_shield,itemId:113636708,entityId:default]Smash Shield[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]25[/color])\n"
+     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/strike_skill,itemId:113542441,entityId:default]Strike[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]15[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/split_shield,itemId:113542441,entityId:default]Smash Shield[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]25[/color])\n"
     }
    ]
   },
@@ -7271,7 +7271,7 @@
      "id": 20,
      "type": "text",
      "icon": "ui/icons/special.png",
-     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/batter_skill,itemId:114228926,entityId:default]Batter[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]15[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/demolish_armor_skill,itemId:114228926,entityId:default]Demolish Armor[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]35[/color])\n"
+     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/batter_skill,itemId:113519293,entityId:default]Batter[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]15[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/demolish_armor_skill,itemId:113519293,entityId:default]Demolish Armor[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]35[/color])\n"
     }
    ]
   },
@@ -7340,7 +7340,7 @@
      "id": 20,
      "type": "text",
      "icon": "ui/icons/special.png",
-     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/throw_net,itemId:114702012,entityId:default]Throw Net[/tooltip] ([color=#135213]5[/color], [color=#8f1e1e]25[/color])\n"
+     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/throw_net,itemId:114522212,entityId:default]Throw Net[/tooltip] ([color=#135213]5[/color], [color=#8f1e1e]25[/color])\n"
     }
    ]
   },
@@ -7430,7 +7430,7 @@
      "id": 20,
      "type": "text",
      "icon": "ui/icons/special.png",
-     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/rf_hew_skill,itemId:113637835,entityId:default]Hew[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]15[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/strike_skill,itemId:113637835,entityId:default]Strike[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]15[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/impale,itemId:113637835,entityId:default]Impale[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]15[/color])\n"
+     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/rf_hew_skill,itemId:80253693,entityId:default]Hew[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]15[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/strike_skill,itemId:80253693,entityId:default]Strike[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]15[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/impale,itemId:80253693,entityId:default]Impale[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]15[/color])\n"
     }
    ]
   },
@@ -7520,7 +7520,7 @@
      "id": 20,
      "type": "text",
      "icon": "ui/icons/special.png",
-     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/rf_voulge_cleave_skill,itemId:113643722,entityId:default]Cleave[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]15[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/rf_gouge_skill,itemId:113643722,entityId:default]Gouge[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]30[/color])\n"
+     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/rf_voulge_cleave_skill,itemId:80262592,entityId:default]Cleave[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]15[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/rf_gouge_skill,itemId:80262592,entityId:default]Gouge[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]30[/color])\n"
     }
    ]
   },
@@ -7610,7 +7610,7 @@
      "id": 20,
      "type": "text",
      "icon": "ui/icons/special.png",
-     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/prong_skill,itemId:114236566,entityId:default]Prong[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]15[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/spearwall,itemId:114236566,entityId:default]Spearwall[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]35[/color])\n"
+     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/prong_skill,itemId:113535141,entityId:default]Prong[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]15[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/spearwall,itemId:113535141,entityId:default]Spearwall[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]35[/color])\n"
     }
    ]
   },
@@ -7687,7 +7687,7 @@
      "id": 20,
      "type": "text",
      "icon": "ui/icons/special.png",
-     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/throw_net,itemId:114677844,entityId:default]Throw Net[/tooltip] ([color=#135213]5[/color], [color=#8f1e1e]25[/color])\n"
+     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/throw_net,itemId:114470783,entityId:default]Throw Net[/tooltip] ([color=#135213]5[/color], [color=#8f1e1e]25[/color])\n"
     }
    ]
   },
@@ -7777,7 +7777,7 @@
      "id": 20,
      "type": "text",
      "icon": "ui/icons/special.png",
-     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/prong_skill,itemId:114235061,entityId:default]Prong[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]12[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/spearwall,itemId:114235061,entityId:default]Spearwall[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]30[/color])\n"
+     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/prong_skill,itemId:113533951,entityId:default]Prong[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]12[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/spearwall,itemId:113533951,entityId:default]Spearwall[/tooltip] ([color=#135213]6[/color], [color=#8f1e1e]30[/color])\n"
     }
    ]
   },
@@ -8676,7 +8676,7 @@
      "id": 4,
      "type": "text",
      "icon": "ui/icons/melee_skill.png",
-     "text": "Has a [color=#135213]47%[/color] chance to succeed, based on Melee Skill. Each failed attempt will increase the chance to succeed for subsequent attempts."
+     "text": "Has a [color=#135213]40%[/color] chance to succeed, based on Melee Skill. Each failed attempt will increase the chance to succeed for subsequent attempts."
     }
    ]
   },
@@ -9955,13 +9955,13 @@
      "id": 7,
      "type": "text",
      "icon": "ui/icons/special.png",
-     "text": "Triggers a morale check to rally fleeing allies within 4 tiles distance, with a bonus to Resolve of [color=#135213]+13[/color] based on this character's Resolve"
+     "text": "Triggers a morale check to rally fleeing allies within 4 tiles distance, with a bonus to Resolve of [color=#135213]+20[/color] based on this character's Resolve"
     },
     {
      "id": 7,
      "type": "text",
      "icon": "ui/icons/special.png",
-     "text": "Triggers a morale check to raise the morale of anyone wavering or worse within 4 tiles distance, with a bonus to Resolve of [color=#135213]+13[/color] based on this character's Resolve, but lowered by [color=#8f1e1e]-10[/color] per tile distance"
+     "text": "Triggers a morale check to raise the morale of anyone wavering or worse within 4 tiles distance, with a bonus to Resolve of [color=#135213]+20[/color] based on this character's Resolve, but lowered by [color=#8f1e1e]-10[/color] per tile distance"
     },
     {
      "id": 7,
@@ -12441,7 +12441,7 @@
     }
    ]
   },
-  "mod_msu.Skill+scripts/skills/actives/batter_skill,itemId:114228926,entityId:default": {
+  "mod_msu.Skill+scripts/skills/actives/batter_skill,itemId:113519293,entityId:default": {
    "name": "Batter",
    "description": "[color=#8f1e1e]Inflicts Blunt Damage [/color]\n\nA strike that can cover the distance of 2 tiles. Its effect can be felt through the thickest of armor.",
    "contentType": "skill",
@@ -12499,7 +12499,7 @@
     }
    ]
   },
-  "mod_msu.Skill+scripts/skills/actives/demolish_armor_skill,itemId:114228926,entityId:default": {
+  "mod_msu.Skill+scripts/skills/actives/demolish_armor_skill,itemId:113519293,entityId:default": {
    "name": "Demolish Armor",
    "description": "[color=#8f1e1e]Inflicts Blunt Damage [/color]\n\nUsing the weapon to batter, deform, rip and otherwise render the target's armor unusable with great effect. Although the impact will be felt through the thickest of armor, it won't inflict the most injury to the wearer.",
    "contentType": "skill",
@@ -12551,7 +12551,7 @@
     }
    ]
   },
-  "mod_msu.Skill+scripts/skills/actives/fire_handgonne_skill,itemId:113648756,entityId:default": {
+  "mod_msu.Skill+scripts/skills/actives/fire_handgonne_skill,itemId:114086055,entityId:default": {
    "name": "Fire Handgonne",
    "description": "[color=#8f1e1e]Inflicts 25% Burning, 75% Piercing Damage [/color]\n\nIgnite the fuse of your Handgonne. Can hit many targets at once, but targets farther away are less likely to be hit. Can not be used while engaged in melee.",
    "contentType": "skill",
@@ -12614,7 +12614,7 @@
     }
    ]
   },
-  "mod_msu.Skill+scripts/skills/actives/impale,itemId:113637835,entityId:default": {
+  "mod_msu.Skill+scripts/skills/actives/impale,itemId:80253693,entityId:default": {
    "name": "Impale",
    "description": "[color=#8f1e1e]Inflicts Piercing Damage [/color]\n\nA thrusting attack that can cover the distance of 2 tiles and can be used from behind the frontline, outside the range of most melee weapons.",
    "contentType": "skill",
@@ -12672,7 +12672,7 @@
     }
    ]
   },
-  "mod_msu.Skill+scripts/skills/actives/prong_skill,itemId:114235061,entityId:default": {
+  "mod_msu.Skill+scripts/skills/actives/prong_skill,itemId:113533951,entityId:default": {
    "name": "Prong",
    "description": "[color=#8f1e1e]Inflicts Piercing Damage [/color]\n\nA thrusting attack that can cover the distance of 2 tiles and can be used from behind the frontline, outside the range of most melee weapons.",
    "contentType": "skill",
@@ -12730,7 +12730,7 @@
     }
    ]
   },
-  "mod_msu.Skill+scripts/skills/actives/prong_skill,itemId:114236566,entityId:default": {
+  "mod_msu.Skill+scripts/skills/actives/prong_skill,itemId:113535141,entityId:default": {
    "name": "Prong",
    "description": "[color=#8f1e1e]Inflicts Piercing Damage [/color]\n\nA thrusting attack that can cover the distance of 2 tiles and can be used from behind the frontline, outside the range of most melee weapons.",
    "contentType": "skill",
@@ -12788,40 +12788,7 @@
     }
    ]
   },
-  "mod_msu.Skill+scripts/skills/actives/reload_bolt,itemId:113646369,entityId:default": {
-   "name": "Reload",
-   "description": "Ready another bolt to be fired. Can not be used while engaged in melee.",
-   "contentType": "skill",
-   "entries": [
-    {
-     "id": 1,
-     "type": "title",
-     "text": "Reload"
-    },
-    {
-     "id": 2,
-     "type": "description",
-     "text": "Ready another bolt to be fired. Can not be used while engaged in melee."
-    },
-    {
-     "id": 3,
-     "type": "text",
-     "text": "[i]Costs [b][color=#8f1e1e]5 AP[/color][/b] to use and builds up [b][color=#135213]20 Fatigue[/color][/b][/i]\n"
-    },
-    {
-     "id": 111,
-     "type": "text",
-     "text": "rf_divider"
-    },
-    {
-     "id": 4,
-     "type": "text",
-     "icon": "ui/tooltips/warning.png",
-     "text": "[color=#8f1e1e]Needs a non-empty quiver of bolts equipped[/color]"
-    }
-   ]
-  },
-  "mod_msu.Skill+scripts/skills/actives/reload_bolt,itemId:113651339,entityId:default": {
+  "mod_msu.Skill+scripts/skills/actives/reload_bolt,itemId:114088386,entityId:default": {
    "name": "Reload",
    "description": "Ready another bolt to be fired. Can not be used while engaged in melee.",
    "contentType": "skill",
@@ -12854,7 +12821,40 @@
     }
    ]
   },
-  "mod_msu.Skill+scripts/skills/actives/reload_handgonne_skill,itemId:113648756,entityId:default": {
+  "mod_msu.Skill+scripts/skills/actives/reload_bolt,itemId:80263628,entityId:default": {
+   "name": "Reload",
+   "description": "Ready another bolt to be fired. Can not be used while engaged in melee.",
+   "contentType": "skill",
+   "entries": [
+    {
+     "id": 1,
+     "type": "title",
+     "text": "Reload"
+    },
+    {
+     "id": 2,
+     "type": "description",
+     "text": "Ready another bolt to be fired. Can not be used while engaged in melee."
+    },
+    {
+     "id": 3,
+     "type": "text",
+     "text": "[i]Costs [b][color=#8f1e1e]5 AP[/color][/b] to use and builds up [b][color=#135213]20 Fatigue[/color][/b][/i]\n"
+    },
+    {
+     "id": 111,
+     "type": "text",
+     "text": "rf_divider"
+    },
+    {
+     "id": 4,
+     "type": "text",
+     "icon": "ui/tooltips/warning.png",
+     "text": "[color=#8f1e1e]Needs a non-empty quiver of bolts equipped[/color]"
+    }
+   ]
+  },
+  "mod_msu.Skill+scripts/skills/actives/reload_handgonne_skill,itemId:114086055,entityId:default": {
    "name": "Reload",
    "description": "Ready another shot to be fired. Can not be used while engaged in melee.",
    "contentType": "skill",
@@ -12887,7 +12887,7 @@
     }
    ]
   },
-  "mod_msu.Skill+scripts/skills/actives/rf_gouge_skill,itemId:113643722,entityId:default": {
+  "mod_msu.Skill+scripts/skills/actives/rf_gouge_skill,itemId:80262592,entityId:default": {
    "name": "Gouge",
    "description": "[color=#8f1e1e]Inflicts Cutting Damage [/color]\n\nA well-placed gouging attack that is likely to inflict debilitating [tooltip=mod_reforged.Concept.InjuryTemporary]injuries[/tooltip].",
    "contentType": "skill",
@@ -12945,7 +12945,7 @@
     }
    ]
   },
-  "mod_msu.Skill+scripts/skills/actives/rf_hew_skill,itemId:113637835,entityId:default": {
+  "mod_msu.Skill+scripts/skills/actives/rf_hew_skill,itemId:80253693,entityId:default": {
    "name": "Hew",
    "description": "[color=#8f1e1e]Inflicts Cutting Damage [/color]\n\nA powerful chopping attack that bears full force on any target.",
    "contentType": "skill",
@@ -12991,7 +12991,7 @@
     }
    ]
   },
-  "mod_msu.Skill+scripts/skills/actives/rf_voulge_cleave_skill,itemId:113643722,entityId:default": {
+  "mod_msu.Skill+scripts/skills/actives/rf_voulge_cleave_skill,itemId:80262592,entityId:default": {
    "name": "Cleave",
    "description": "[color=#8f1e1e]Inflicts Cutting Damage [/color]\n\nA brute force cleaving attack that can inflict bleeding wounds if there is no armor absorbing the blow and if the target is able to bleed at all.",
    "contentType": "skill",
@@ -13043,64 +13043,7 @@
     }
    ]
   },
-  "mod_msu.Skill+scripts/skills/actives/shoot_bolt,itemId:113646369,entityId:default": {
-   "name": "Shoot Bolt",
-   "description": "[color=#8f1e1e]Inflicts Piercing Damage [/color]\n\nA quick pull of the trigger to loose a bolt. Must be reloaded after each shot to be able to fire again.",
-   "contentType": "skill",
-   "entries": [
-    {
-     "id": 1,
-     "type": "title",
-     "text": "Shoot Bolt"
-    },
-    {
-     "id": 2,
-     "type": "description",
-     "text": "[color=#8f1e1e]Inflicts Piercing Damage [/color]\n\nA quick pull of the trigger to loose a bolt. Must be reloaded after each shot to be able to fire again."
-    },
-    {
-     "id": 3,
-     "type": "text",
-     "text": "[i]Costs [b][color=#8f1e1e]3 AP[/color][/b] to use and builds up [b][color=#135213]5 Fatigue[/color][/b][/i]\n"
-    },
-    {
-     "id": 4,
-     "type": "text",
-     "icon": "ui/icons/regular_damage.png",
-     "text": "Inflicts [color=#8f1e1e]50[/color] - [color=#8f1e1e]70[/color] damage to hitpoints, of which [color=#8f1e1e]0[/color] - [color=#8f1e1e]35[/color] can ignore armor"
-    },
-    {
-     "id": 5,
-     "type": "text",
-     "icon": "ui/icons/armor_damage.png",
-     "text": "Inflicts [color=#8f1e1e]37[/color] - [color=#8f1e1e]52[/color] damage to armor"
-    },
-    {
-     "id": 6,
-     "type": "text",
-     "icon": "ui/icons/vision.png",
-     "text": "Has a range of [color=#135213]6[/color] tiles on even ground, more if shooting downhill"
-    },
-    {
-     "id": 7,
-     "type": "text",
-     "icon": "ui/icons/hitchance.png",
-     "text": "Has [color=#135213]+15%[/color] chance to hit, and [color=#8f1e1e]-3%[/color] per tile of distance"
-    },
-    {
-     "id": 111,
-     "type": "text",
-     "text": "rf_divider"
-    },
-    {
-     "id": 8,
-     "type": "text",
-     "icon": "ui/tooltips/warning.png",
-     "text": "[color=#8f1e1e]Needs a non-empty quiver of bolts equipped[/color]"
-    }
-   ]
-  },
-  "mod_msu.Skill+scripts/skills/actives/shoot_bolt,itemId:113651339,entityId:default": {
+  "mod_msu.Skill+scripts/skills/actives/shoot_bolt,itemId:114088386,entityId:default": {
    "name": "Shoot Bolt",
    "description": "[color=#8f1e1e]Inflicts Piercing Damage [/color]\n\nA quick pull of the trigger to loose a bolt. Must be reloaded after each shot to be able to fire again.",
    "contentType": "skill",
@@ -13157,7 +13100,64 @@
     }
    ]
   },
-  "mod_msu.Skill+scripts/skills/actives/spearwall,itemId:114235061,entityId:default": {
+  "mod_msu.Skill+scripts/skills/actives/shoot_bolt,itemId:80263628,entityId:default": {
+   "name": "Shoot Bolt",
+   "description": "[color=#8f1e1e]Inflicts Piercing Damage [/color]\n\nA quick pull of the trigger to loose a bolt. Must be reloaded after each shot to be able to fire again.",
+   "contentType": "skill",
+   "entries": [
+    {
+     "id": 1,
+     "type": "title",
+     "text": "Shoot Bolt"
+    },
+    {
+     "id": 2,
+     "type": "description",
+     "text": "[color=#8f1e1e]Inflicts Piercing Damage [/color]\n\nA quick pull of the trigger to loose a bolt. Must be reloaded after each shot to be able to fire again."
+    },
+    {
+     "id": 3,
+     "type": "text",
+     "text": "[i]Costs [b][color=#8f1e1e]3 AP[/color][/b] to use and builds up [b][color=#135213]5 Fatigue[/color][/b][/i]\n"
+    },
+    {
+     "id": 4,
+     "type": "text",
+     "icon": "ui/icons/regular_damage.png",
+     "text": "Inflicts [color=#8f1e1e]50[/color] - [color=#8f1e1e]70[/color] damage to hitpoints, of which [color=#8f1e1e]0[/color] - [color=#8f1e1e]35[/color] can ignore armor"
+    },
+    {
+     "id": 5,
+     "type": "text",
+     "icon": "ui/icons/armor_damage.png",
+     "text": "Inflicts [color=#8f1e1e]37[/color] - [color=#8f1e1e]52[/color] damage to armor"
+    },
+    {
+     "id": 6,
+     "type": "text",
+     "icon": "ui/icons/vision.png",
+     "text": "Has a range of [color=#135213]6[/color] tiles on even ground, more if shooting downhill"
+    },
+    {
+     "id": 7,
+     "type": "text",
+     "icon": "ui/icons/hitchance.png",
+     "text": "Has [color=#135213]+15%[/color] chance to hit, and [color=#8f1e1e]-3%[/color] per tile of distance"
+    },
+    {
+     "id": 111,
+     "type": "text",
+     "text": "rf_divider"
+    },
+    {
+     "id": 8,
+     "type": "text",
+     "icon": "ui/tooltips/warning.png",
+     "text": "[color=#8f1e1e]Needs a non-empty quiver of bolts equipped[/color]"
+    }
+   ]
+  },
+  "mod_msu.Skill+scripts/skills/actives/spearwall,itemId:113533951,entityId:default": {
    "name": "Spearwall",
    "description": "Prepare to immediately attack any opponent that attempts to move into melee range and, on a hit, prevent that opponent from closing in. Targets hit will receive half the damage of a normal Prong attack.",
    "contentType": "skill",
@@ -13185,7 +13185,7 @@
     }
    ]
   },
-  "mod_msu.Skill+scripts/skills/actives/spearwall,itemId:114236566,entityId:default": {
+  "mod_msu.Skill+scripts/skills/actives/spearwall,itemId:113535141,entityId:default": {
    "name": "Spearwall",
    "description": "Prepare to immediately attack any opponent that attempts to move into melee range and, on a hit, prevent that opponent from closing in. Targets hit will receive half the damage of a normal Prong attack.",
    "contentType": "skill",
@@ -13213,7 +13213,7 @@
     }
    ]
   },
-  "mod_msu.Skill+scripts/skills/actives/split_shield,itemId:113636708,entityId:default": {
+  "mod_msu.Skill+scripts/skills/actives/split_shield,itemId:113542441,entityId:default": {
    "name": "Smash Shield",
    "description": "An attack specifically aimed at an opponent's shield. Can only be used against targets that carry a shield. Will always hit and do damage to the shield, while tiring the target.",
    "contentType": "skill",
@@ -13253,7 +13253,7 @@
     }
    ]
   },
-  "mod_msu.Skill+scripts/skills/actives/strike_skill,itemId:113636708,entityId:default": {
+  "mod_msu.Skill+scripts/skills/actives/strike_skill,itemId:113542441,entityId:default": {
    "name": "Strike",
    "description": "[color=#8f1e1e]Inflicts Cutting Damage [/color]\n\nA sweeping strike that can cover the distance of 2 tiles and can be used from behind the frontline, outside the range of most other melee weapons.",
    "contentType": "skill",
@@ -13305,7 +13305,7 @@
     }
    ]
   },
-  "mod_msu.Skill+scripts/skills/actives/strike_skill,itemId:113637835,entityId:default": {
+  "mod_msu.Skill+scripts/skills/actives/strike_skill,itemId:80253693,entityId:default": {
    "name": "Strike",
    "description": "[color=#8f1e1e]Inflicts Cutting Damage [/color]\n\nA sweeping strike that can cover the distance of 2 tiles and can be used from behind the frontline, outside the range of most other melee weapons.",
    "contentType": "skill",
@@ -13357,7 +13357,7 @@
     }
    ]
   },
-  "mod_msu.Skill+scripts/skills/actives/throw_net,itemId:114677844,entityId:default": {
+  "mod_msu.Skill+scripts/skills/actives/throw_net,itemId:114470783,entityId:default": {
    "name": "Throw Net",
    "description": "Throw a net on your target in order to prevent them from moving or defending themself effectively. Will always hit if the enemy isn't immune.",
    "contentType": "skill",
@@ -13391,7 +13391,7 @@
     }
    ]
   },
-  "mod_msu.Skill+scripts/skills/actives/throw_net,itemId:114702012,entityId:default": {
+  "mod_msu.Skill+scripts/skills/actives/throw_net,itemId:114522212,entityId:default": {
    "name": "Throw Net",
    "description": "Throw a net on your target in order to prevent them from moving or defending themself effectively. Will always hit if the enemy isn't immune.",
    "contentType": "skill",
