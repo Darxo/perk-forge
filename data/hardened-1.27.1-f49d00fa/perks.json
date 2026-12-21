@@ -1,6 +1,6 @@
 {
  "formatVersion": 2,
- "generated": "2026-12-19T00:37:02+00:00",
+ "generated": "2026-12-21T03:22:47+00:00",
  "gameVersion": "1.5.2.3",
  "dataset": {
   "id": "hardened-1.27.1-f49d00fa",
@@ -7344,7 +7344,7 @@
      "id": 20,
      "type": "text",
      "icon": "ui/icons/special.png",
-     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/fire_handgonne_skill,itemId:115023903,entityId:default]Fire Handgonne[/tooltip] ([color=#135213]3[/color], [color=#8f1e1e]5[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/reload_handgonne_skill,itemId:115023903,entityId:default]Reload[/tooltip] ([color=#135213]7[/color], [color=#8f1e1e]25[/color])\n"
+     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/fire_handgonne_skill,itemId:113295370,entityId:default]Fire Handgonne[/tooltip] ([color=#135213]3[/color], [color=#8f1e1e]5[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/reload_handgonne_skill,itemId:113295370,entityId:default]Reload[/tooltip] ([color=#135213]7[/color], [color=#8f1e1e]25[/color])\n"
     }
    ]
   },
@@ -7425,7 +7425,7 @@
      "id": 20,
      "type": "text",
      "icon": "ui/icons/special.png",
-     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/throw_spear_skill,itemId:116056754,entityId:default]Throw Spear[/tooltip] ([color=#135213]4[/color], [color=#8f1e1e]15[/color])\n"
+     "text": "Skills: ([color=#135213]AP[/color], [color=#8f1e1e]Fatigue[/color])\n- [tooltip=mod_msu.Skill+scripts/skills/actives/throw_spear_skill,itemId:101342908,entityId:default]Throw Spear[/tooltip] ([color=#135213]4[/color], [color=#8f1e1e]15[/color])\n"
     }
    ]
   },
@@ -10600,7 +10600,7 @@
      "id": 12,
      "type": "text",
      "icon": "ui/icons/special.png",
-     "text": "These [tooltip=mod_reforged.Concept.MoraleCheck]Morale Check[/tooltip] have a bonus of [color=#135213]40%[/color] ([color=#135213]15[/color]) of your [tooltip=mod_reforged.Concept.Bravery]Resolve[/tooltip] and [color=#8f1e1e]&nbsp–&nbsp15[/color] per tile between the target and you"
+     "text": "These [tooltip=mod_reforged.Concept.MoraleCheck]Morale Check[/tooltip] have a bonus of [color=#135213]40%[/color] ([color=#135213]20[/color]) of your [tooltip=mod_reforged.Concept.Bravery]Resolve[/tooltip] and [color=#8f1e1e]&nbsp–&nbsp15[/color] per tile between the target and you"
     },
     {
      "id": 13,
@@ -12782,7 +12782,7 @@
     }
    ]
   },
-  "mod_msu.Skill+scripts/skills/actives/fire_handgonne_skill,itemId:115023903,entityId:default": {
+  "mod_msu.Skill+scripts/skills/actives/fire_handgonne_skill,itemId:113295370,entityId:default": {
    "name": "Fire Handgonne",
    "description": "[color=#1e468f]Tags: [/color]Attack, Ranged, AoE, Weapon (Firearm), Two-Handed, 25% Burning Damage, 75% Piercing Damage\n\nIgnite the fuse of your Handgonne. Can hit many targets at once, but targets farther away are less likely to be hit. Can not be used while engaged in melee.",
    "contentType": "skill",
@@ -12863,7 +12863,7 @@
     }
    ]
   },
-  "mod_msu.Skill+scripts/skills/actives/reload_handgonne_skill,itemId:115023903,entityId:default": {
+  "mod_msu.Skill+scripts/skills/actives/reload_handgonne_skill,itemId:113295370,entityId:default": {
    "name": "Reload",
    "description": "[color=#1e468f]Tags: [/color]Non-Attack, Weapon (Firearm), Two-Handed\n\nReady another shot to be fired.",
    "contentType": "skill",
@@ -12928,7 +12928,7 @@
     }
    ]
   },
-  "mod_msu.Skill+scripts/skills/actives/throw_spear_skill,itemId:116056754,entityId:default": {
+  "mod_msu.Skill+scripts/skills/actives/throw_spear_skill,itemId:101342908,entityId:default": {
    "name": "Throw Spear",
    "description": "[color=#1e468f]Tags: [/color]Attack, Ranged, Weapon (Throwable), Tool, One-Handed, Piercing Damage\n\nHurl a throwing spear at a target in order to render their shield unusable. Targets with a shield will always be hit. Hitting a target without a shield can inflict devastating damage instead, but the attack may miss. Can not be used while engaged in melee.",
    "contentType": "skill",
