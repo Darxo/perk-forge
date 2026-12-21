@@ -1,6 +1,8 @@
 /* pages/index.css: the start page */
 
 /* Start page */
+.release-notes { margin: 0; font-size: .9rem; }
+.page-intro strong { color: var(--text); }
 .tool-grid {
 	display: grid;
 	grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
@@ -30,8 +32,10 @@ a.tool-tile:hover { outline: 2px solid var(--gold); }
 .dataset-family a.current { font-weight: bold; }
 .dataset-family li.unreadable { opacity: .55; }
 
-/* Feedback */
-.feedback { margin: 0 0 2.5rem; }
-.feedback-list { margin: 0; padding-left: 1.1rem; color: var(--text-dim); }
-.feedback-list li { margin: .3rem 0; }
-.feedback-list strong { color: var(--text); }
+/* Privacy & Trust, Feedback, Run it yourself */
+.privacy, .feedback { margin: 0 0 2.5rem; }
+.point-list { margin: 0; padding-left: 1.1rem; color: var(--text-dim); }
+.point-list li { margin: .3rem 0; }
+.point-list strong { color: var(--text); }
+.self-hosting { margin: 0 0 2.5rem; color: var(--text-dim); }
+.self-hosting p { margin: 0; }
